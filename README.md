@@ -1,4 +1,4 @@
-Apache Dubbo Committer</br>
+Apache Dubbo PMC</br>
 Oceanbase Powercontext Committer</br>
 vllm semantic-router workgroup Member</br>
 
